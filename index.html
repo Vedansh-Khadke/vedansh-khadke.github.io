@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vedansh Khadke | Technical support and backend projects</title>
+<meta name="description" content="Vedansh Khadke is a computer engineering graduate in Pune, India, looking for a technical support or customer service role. See three projects, his experience and his resume.">
+<meta name="theme-color" content="#07141a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vedansh Khadke: I get questions answered">
+<meta property="og:description" content="Computer engineering graduate in Pune, looking for a technical support or customer service role.">
+<link rel="canonical" href="https://vedansh-khadke.github.io/">
+<meta property="og:url" content="https://vedansh-khadke.github.io/">
+<meta property="og:image" content="https://vedansh-khadke.github.io/assets/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="I get questions answered. Vedansh Khadke, computer engineering graduate, Pune.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(function (d) {
+  var t = null;
+  try { t = localStorage.getItem('theme'); } catch (e) {}
+  if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  d.dataset.theme = t;
+  d.classList.add('js');
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('motion');
+  try { if (document.createElement('canvas').getContext('webgl2')) d.classList.add('motion3d'); } catch (e) {}
+})(document.documentElement);
+</script>
+<link rel="modulepreload" href="js/blocks.js">
+<link rel="modulepreload" href="assets/vendor/three.module.min.js">
+<link rel="modulepreload" href="assets/vendor/RoundedBoxGeometry.js">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/windows.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="blocks" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="brand" href="#top">Vedansh Khadke</a>
+  <nav id="nav" aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light theme">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+      <mask id="bite"><rect width="24" height="24" fill="#fff"/><circle class="bite" cx="17" cy="7" r="6.5" fill="#000"/></mask>
+      <circle class="disc" cx="12" cy="12" r="8" fill="currentColor" mask="url(#bite)"/>
+      <g class="rays" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.5v2M12 20.5v2M1.5 12h2M20.5 12h2M4.6 4.6 6 6M18 18l1.4 1.4M4.6 19.4 6 18M18 6l1.4-1.4"/></g>
+    </svg>
+  </button>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="wrap hero-in">
+    <div class="glyph" data-anchor="hero" aria-hidden="true"></div>
+    <div class="talk">
+      <p class="asked" id="asked" aria-hidden="true"></p>
+      <h1 id="hero-title">Hello, I’m Vedansh</h1>
+      <p class="sr" id="heard" aria-live="polite"></p>
+    </div>
+    <div class="intro">
+      <p class="lede">A computer engineering graduate in Pune, looking for a technical support or customer service role.</p>
+      <p class="actions"><a class="btn dark" href="assets/Vedansh_Khadke_Resume.pdf">Open my resume</a></p>
+    </div>
+    <div class="asks" id="asks" role="group" aria-label="Ask me a question">
+      <button type="button" class="ask a1" data-ask="do" aria-pressed="false">What do you do?</button>
+      <button type="button" class="ask a4" data-ask="where" aria-pressed="false">Where are you?</button>
+      <button type="button" class="ask a2" data-ask="built" aria-pressed="false">What have you built?</button>
+      <button type="button" class="ask a3" data-ask="role" aria-pressed="false">What are you looking for?</button>
+    </div>
+  </div>
+</section>
+
+<!-- TICKETS -->
+<section class="tickets" id="tickets" aria-labelledby="tickets-title">
+  <div class="wrap">
+    <h2 id="tickets-title">Three projects, three questions</h2>
+    <ul class="stack" data-anchor="cards">
+      <li><a class="ticket tk-chat" href="#chatbot">
+        <span class="tk-main"><span class="tk-q">How does this work here?</span><span class="tk-name">Institute Information Chatbot</span></span>
+        <span class="perf" aria-hidden="true"><i></i><i></i></span>
+        <span class="tk-stub" aria-hidden="true"><span class="art art-chat"><i class="me"></i><i></i><i class="me short"></i></span></span></a></li>
+      <li><a class="ticket tk-mentor" href="#mentor">
+        <span class="tk-main"><span class="tk-q">Who can teach me this?</span><span class="tk-name">Mentor–Student Platform</span></span>
+        <span class="perf" aria-hidden="true"><i></i><i></i></span>
+        <span class="tk-stub" aria-hidden="true"><span class="art art-code"><i></i><i></i><i></i><i></i><i></i></span></span></a></li>
+      <li><a class="ticket tk-jobs" href="#jobs">
+        <span class="tk-main"><span class="tk-q">Who is hiring?</span><span class="tk-name">Job Portal</span></span>
+        <span class="perf" aria-hidden="true"><i></i><i></i></span>
+        <span class="tk-stub" aria-hidden="true"><span class="art art-rows"><i class="new"></i><i></i><i></i></span></span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="map" id="map" aria-labelledby="map-title">
+  <div class="wrap map-grid">
+    <div class="map-copy">
+      <h2 id="map-title">What connects them</h2>
+      <p class="sub">Spring Boot runs two of these projects. A relational database sits behind the mentor platform and the chatbot.</p>
+      <ul class="map-list">
+        <li><button type="button" class="pick" data-node="chatbot">Institute Information Chatbot</button><span>OpenAI API, MySQL, JSON</span></li>
+        <li><button type="button" class="pick" data-node="mentor">Mentor–Student Platform</button><span>Spring Boot, PostgreSQL, Docker</span></li>
+        <li><button type="button" class="pick" data-node="jobs">Job Portal</button><span>Java, Spring Boot, Spring MVC, Maven</span></li>
+      </ul>
+      <p class="map-say" aria-live="polite" id="map-say"></p>
+    </div>
+    <div class="graph" id="graph" data-anchor="map" role="group" aria-label="Project map. Select a project or tool, or drag it."></div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="work" id="work" aria-labelledby="work-title">
+  <div class="wrap work-head">
+    <h2 id="work-title">Selected work</h2>
+    <p class="sub">Each project starts with someone who needs an answer.</p>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">All <b>3</b></button>
+      <button type="button" class="chip" data-filter="spring" aria-pressed="false">Spring Boot <b>2</b></button>
+      <button type="button" class="chip" data-filter="ai" aria-pressed="false">AI <b>1</b></button>
+      <span class="count" aria-live="polite" id="count">Showing 3 projects</span>
+    </div>
+    <div class="work-rule" data-anchor="workrule" aria-hidden="true"></div>
+  </div>
+
+  <div class="wrap work-grid">
+    <div class="articles">
+
+      <article class="project" id="chatbot" data-kind="ai">
+        <div class="p-text">
+          <h3>Institute Information Chatbot</h3>
+          <p>I built a chatbot for people with common questions about the institute. They type a question and it answers quickly, using AI.</p>
+          <dl>
+            <div><dt>How it flows</dt><dd><ol class="flow"><li>Question</li><li>AI chatbot</li><li>Answer</li></ol></dd></div>
+            <div><dt>Built with</dt><dd>OpenAI API, MySQL, JSON</dd></div>
+          </dl>
+          <a class="link" href="mailto:vedkhadke263@gmail.com?subject=Institute%20Information%20Chatbot">Ask me about the chatbot</a>
+        </div>
+        <figure class="win win-chat" data-steps="300,1500,2300,3500,4700,6100,6900,8000">
+          <div class="bar"><b>Institute chatbot</b><span class="note">Illustration<i>, sample data</i></span><button type="button" class="replay" aria-label="Replay the chatbot animation">Replay</button></div>
+          <div class="body" role="img" aria-label="Illustration of the chatbot. Someone asks which documents they need for admission, then where the library is, and gets an answer to each.">
+            <div class="c-side"><b>Common questions</b><span class="t1">Admission</span><span class="t2">Library</span><span>Timetable</span><span>Exams</span></div>
+            <div class="c-main">
+              <div class="c-log">
+                <p class="bot">Hello. What would you like to know about the institute?</p>
+                <p class="me" data-at="2">Which documents do I need for admission?</p>
+                <p class="bot dots" data-at="3" data-until="4"><i></i><i></i><i></i></p>
+                <p class="bot" data-at="4">Bring your mark sheets, a photo ID and two photos. The office checks them on the day.</p>
+                <p class="me" data-at="6">Where is the library?</p>
+                <p class="bot dots" data-at="7" data-until="8"><i></i><i></i><i></i></p>
+                <p class="bot" data-at="8">First floor of the main building, next to the seminar hall.</p>
+              </div>
+              <div class="c-input"><span class="ghost" data-at="0">Type a question</span><span data-at="1" data-until="2" data-type>Which documents do I need for admission?</span><span data-at="5" data-until="6" data-type>Where is the library?</span><i class="send"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M8 14V3M3.5 7.5 8 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></i></div>
+            </div>
+          </div>
+        </figure>
+      </article>
+
+      <article class="project" id="mentor" data-kind="spring">
+        <div class="p-text">
+          <h3>One-to-One Mentor–Student Platform</h3>
+          <p>I built a platform that matches students with mentors for one-to-one sessions. It checks availability before a booking, to prevent clashes.</p>
+          <p>In a session, the two share a live code editor, a video call and a chat. Students, mentors and admins each have their own role.</p>
+          <dl>
+            <div><dt>How it flows</dt><dd><ol class="flow"><li>Find a mentor</li><li>Book a free time</li><li>Solve it together</li></ol></dd></div>
+            <div><dt>Built with</dt><dd>Spring Boot, PostgreSQL, Docker</dd></div>
+          </dl>
+          <a class="link" href="mailto:vedkhadke263@gmail.com?subject=Mentor-Student%20Platform">Ask me about the mentor platform</a>
+        </div>
+        <figure class="win win-mentor" data-steps="700,1700,3300,5200,6900,8100,9300">
+          <div class="bar"><b>Mentor–Student Platform</b><span class="note">Recreated<i> with sample data</i></span><button type="button" class="replay" aria-label="Replay the mentor platform animation">Replay</button></div>
+          <div class="body" role="img" aria-label="Recreation of a live mentoring session. A student’s Java loop runs past the end of an array. The mentor joins the call and gives a hint in the chat, and the student fixes the loop in the shared editor.">
+            <div class="s-head">
+              <div><b>Java arrays and loops</b><span class="s-badge">ACTIVE</span><p>Mentor: Vedansh <i class="dot m"></i> Student: Asha <i class="dot on2"></i></p></div>
+              <span class="s-btn">Copy invite link</span><span class="s-btn red">End session</span><span class="s-dash">Dashboard</span>
+            </div>
+            <div class="s-main">
+              <div class="s-code">
+                <div class="s-tool"><span>java<svg viewBox="0 0 10 6" width="9" height="6"><path d="m1 1 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span><em>Live</em></div>
+                <pre><code><span><i class="cm">// Find the highest score</i></span><span><i class="kw">class</i> <i class="ty">Scores</i> {</span><span>  <i class="kw">public static void</i> main(<i class="ty">String</i>[] args) {</span><span>    <i class="kw">int</i>[] scores = {<i class="nu">72</i>, <i class="nu">88</i>, <i class="nu">95</i>, <i class="nu">64</i>};</span><span>    <i class="kw">int</i> highest = scores[<i class="nu">0</i>];</span><span></span><span class="hotline">    <i class="kw">for</i> (<i class="kw">int</i> i = <i class="nu">1</i>; i <b class="op"><u>&lt;=</u><s>&lt;</s></b> scores.length; i++) {</span><span>      <i class="kw">if</i> (scores[i] &gt; highest) {</span><span>        highest = scores[i];</span><span>      }</span><span>    }</span><span>    <i class="ty">System</i>.out.println(highest);</span><span>  }</span><span>}</span></code></pre>
+              </div>
+              <div class="s-side">
+                <div class="s-call">
+                  <div class="s-video"><p>Waiting for your mentor to join…</p>
+                    <svg class="big" viewBox="0 0 80 60"><circle cx="40" cy="25" r="11"/><path d="M17 60c1-15 10-21 23-21s22 6 23 21z"/></svg>
+                    <span class="self"><svg viewBox="0 0 80 60"><circle cx="40" cy="25" r="11"/><path d="M17 60c1-15 10-21 23-21s22 6 23 21z"/></svg></span></div>
+                  <div class="s-ctl"><span>Mute</span><span>Camera off</span><span class="red">Hang up</span></div>
+                </div>
+                <div class="s-chat"><b>Chat</b>
+                  <div class="s-log">
+                    <p class="you" data-at="1">I get an out of bounds error.</p>
+                    <p data-at="3">Where should your loop stop?</p>
+                    <p class="you" data-at="5">Before the length. Fixing it.</p>
+                    <p data-at="7">Exactly. Run it again.</p>
+                  </div>
+                  <div class="s-input"><span>Type a message…</span><i>Send</i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </figure>
+      </article>
+
+      <article class="project" id="jobs" data-kind="spring">
+        <div class="p-text">
+          <h3>Job Portal Web Application</h3>
+          <p>I built a portal where people can view job listings, add new ones and submit them. The server handles each form.</p>
+          <dl>
+            <div><dt>How it flows</dt><dd><ol class="flow"><li>Fill in the form</li><li>Server handles it</li><li>Job is listed</li></ol></dd></div>
+            <div><dt>Built with</dt><dd>Java, Spring Boot, Spring MVC, Maven</dd></div>
+          </dl>
+          <a class="link" href="mailto:vedkhadke263@gmail.com?subject=Job%20Portal">Ask me about the job portal</a>
+        </div>
+        <figure class="win win-jobs" data-steps="500,1700,2700,4200,5400">
+          <div class="bar"><b>Job Portal</b><span class="note">Illustration<i>, sample data</i></span><button type="button" class="replay" aria-label="Replay the job portal animation">Replay</button></div>
+          <div class="body" role="img" aria-label="Illustration of the job portal. Someone fills in a job form and submits it, and the new job appears at the top of the listings.">
+            <div class="j-form"><b>Add a job</b>
+              <label>Job title<span class="field"><span data-at="1" data-type>Support engineer</span></span></label>
+              <label>Location<span class="field"><span data-at="2" data-type>Pune</span></span></label>
+              <label>Description<span class="field tall"><span data-at="3" data-type>Help customers solve technical problems.</span></span></label>
+              <span class="j-btn">Submit job</span>
+              <span class="j-ok" data-at="4">Form received by the server</span>
+            </div>
+            <div class="j-list"><b>Job listings</b>
+              <div class="j-item fresh" data-at="5"><b>Support engineer</b><span>Pune</span></div>
+              <div class="j-item"><b>Java developer</b><span>Mumbai</span></div>
+              <div class="j-item"><b>Data entry assistant</b><span>Pune</span></div>
+              <div class="j-item"><b>Service desk analyst</b><span>Nashik</span></div>
+            </div>
+          </div>
+        </figure>
+      </article>
+    </div>
+    <div class="pin"><div class="pin-in" data-anchor="work"></div></div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="exp" id="experience" aria-labelledby="exp-title">
+  <div class="wrap exp-head">
+    <h2 id="exp-title">Experience and education</h2>
+    <p class="sub only-3d">The tower has one slab for each month from March 2020 to May 2026.</p>
+  </div>
+  <div class="wrap exp-grid">
+    <div class="tower-col" aria-hidden="true"><div class="tower" data-anchor="tower"></div></div>
+    <ol class="roles">
+      <li data-from="2026-05" data-to="2026-05"><h3>B.E. in Computer Engineering</h3><p class="org">P.E.S. Modern College of Engineering, Pune</p><p class="when">Graduated <time datetime="2026-05">May 2026</time></p></li>
+      <li data-from="2025-08" data-to="2025-12"><h3>Backend Masters certification</h3><p class="org">Scriptsprite</p><p class="when"><time datetime="2025-08">Aug 2025</time> to <time datetime="2025-12">Dec 2025</time></p></li>
+      <li data-from="2025-01" data-to="2025-04"><h3>Intern</h3><p class="org">Scriptsprite</p><p class="when"><time datetime="2025-01">Jan 2025</time> to <time datetime="2025-04">Apr 2025</time></p><p>I worked on backend coding, debugging and database tasks as part of a team. I also kept a clear record of each day’s work.</p></li>
+      <li data-from="2024-12" data-to="2024-12"><h3>Seminar volunteer</h3><p class="org">P.E.S. Modern College of Engineering</p><p class="when"><time datetime="2024-12">Dec 2024</time></p><p>I coordinated a college seminar. I guided attendees, supported the speakers and handled questions on the spot.</p></li>
+      <li data-from="2024-07" data-to="2025-05"><h3>Management Head</h3><p class="org">CSI Community, P.E.S. Modern College of Engineering</p><p class="when"><time datetime="2024-07">Jul 2024</time> to <time datetime="2025-05">May 2025</time></p><p>I held this role in the college’s Computer Society of India community for 11 months.</p></li>
+      <li data-from="2023-06" data-to="2024-05"><h3>Event marketing team member</h3><p class="org">CSI Community</p><p class="when"><time datetime="2023-06">Jun 2023</time> to <time datetime="2024-05">May 2024</time></p><p>I promoted a college event to students and answered participants’ questions.</p></li>
+      <li data-from="2022-03" data-to="2022-03"><h3>Higher Secondary Certificate</h3><p class="org">National Science Junior College</p><p class="when"><time datetime="2022-03">Mar 2022</time></p></li>
+      <li data-from="2020-03" data-to="2020-03"><h3>Secondary School Certificate</h3><p class="org">Holy Cross Convent High School</p><p class="when"><time datetime="2020-03">Mar 2020</time></p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills" aria-labelledby="skills-title">
+  <div class="wrap skills-head">
+    <div><h2 id="skills-title">What I work with</h2>
+    <p class="sub only-js">Pick a project or role to see its tools and skills. Pick a tool to see where I used it.</p></div>
+    <div class="prompt" data-anchor="skills" aria-hidden="true"></div>
+  </div>
+  <div class="wrap skills-grid">
+    <div class="sk-left">
+      <div class="sources" id="sources"></div>
+      <div class="groups" id="groups">
+        <div><h3>Backend</h3><ul><li>Java</li><li>Spring Boot</li><li>Spring MVC</li><li>Spring Security</li><li>JWT</li><li>Hibernate</li><li>JDBC</li></ul></div>
+        <div><h3>Data and AI</h3><ul><li>PostgreSQL</li><li>MySQL</li><li>JSON</li><li>OpenAI API</li></ul></div>
+        <div><h3>Build and ship</h3><ul><li>Docker</li><li>Maven</li><li>GitHub</li></ul></div>
+        <div><h3>With people</h3><ul><li>English, spoken and written</li><li>Active listening</li><li>Customer service</li><li>Query handling</li></ul></div>
+        <div><h3>At work</h3><ul><li>Problem solving</li><li>Teamwork</li><li>Time management</li><li>Data entry</li><li>Documentation</li></ul></div>
+      </div>
+    </div>
+    <div class="term-col"><div class="term" id="term"><div class="bar"><b>skills</b></div><div class="term-out" id="term-out" role="status"></div></div></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about" aria-labelledby="about-title">
+  <div class="wrap about-grid">
+    <div class="clock-col">
+      <div class="clock" data-anchor="clock" aria-hidden="true"></div>
+      <p class="time"><span class="digits" id="digits" hidden></span><span>Pune, India<span id="tz" hidden>, my local time</span></span></p>
+    </div>
+    <div class="about-copy">
+      <h2 id="about-title">Both sides of a question</h2>
+      <p class="big">I’ve built software that answers people, and I’ve stood at college events answering them myself.</p>
+      <p>I have a B.E. in Computer Engineering from P.E.S. Modern College of Engineering in Pune. My backend work is in Java and Spring Boot, including a four-month internship at Scriptsprite.</p>
+      <p>I joined the college’s Computer Society of India community on the event marketing team and later became its Management Head. Now I’m looking for a technical support or customer service role.</p>
+      <h3>Certifications</h3>
+      <ul class="certs"><li><b>Backend Masters</b> Scriptsprite, 2025</li><li><b>Claude 101</b> Anthropic</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact-grid">
+    <div class="contact-copy">
+      <h2 id="contact-title">Now, your question</h2>
+      <p class="sub">Ask me about a support role, a project or anything on my resume.</p>
+      <p class="actions"><a class="btn dark" href="mailto:vedkhadke263@gmail.com?subject=A%20question%20for%20Vedansh">Email me</a></p>
+      <ul class="links">
+        <li><a href="mailto:vedkhadke263@gmail.com"><b>Email</b><span>vedkhadke263@gmail.com</span></a></li>
+        <li><a href="https://www.linkedin.com/in/vedansh-khadke-94b860250"><b>LinkedIn</b><span>vedansh-khadke-94b860250</span></a></li>
+        <li><a href="assets/Vedansh_Khadke_Resume.pdf"><b>Resume</b><span>PDF, one page</span></a></li>
+      </ul>
+    </div>
+    <div class="contact-side">
+      <div class="tick" data-anchor="contact" aria-hidden="true"></div>
+      <figure class="mail" id="mail" data-steps="300,1300,2300,6200">
+        <div class="bar"><b>New message</b><span class="note">Example</span><button type="button" class="replay" aria-label="Replay the message animation">Replay</button></div>
+        <div class="body" role="img" aria-label="Example message to Vedansh, asking for a time to talk about a support role.">
+          <p class="row"><span>To</span><span data-at="1" data-type>Vedansh Khadke</span></p>
+          <p class="row"><span>Subject</span><span data-at="2" data-type>A support role</span></p>
+          <p class="msg" data-at="3" data-type>Hi Vedansh, we have a technical support opening on our team. When are you free to talk about it?</p>
+          <p class="sent" data-at="4">Ready to send</p>
+        </div>
+      </figure>
+    </div>
+  </div>
+  <footer class="wrap"><span>Vedansh Khadke, Pune</span><a href="#top">Back to top</a></footer>
+</section>
+</main>
+</body>
+</html>
